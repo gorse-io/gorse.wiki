@@ -1,4 +1,0 @@
-- [ ] Concurrent Computing
-- [ ] Lua Script
-- [ ] Top-N Algorithms
-- [ ] Content-based
