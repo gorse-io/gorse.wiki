@@ -1,2 +1,2 @@
-- MovieLens
-- Netflix
+- [MovieLens](https://grouplens.org/datasets/movielens/)
+- [Netflix](https://www.kaggle.com/netflix-inc/netflix-prize-data/version/1)
