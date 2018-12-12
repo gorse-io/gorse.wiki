@@ -1,4 +1,4 @@
-New model could be implemented easily in `gorse`. A model is consisted of a struct and several methods.
+A new model could be implemented easily in `gorse`. A model consists of a struct and several methods.
 
 ## Structure
 
@@ -38,7 +38,7 @@ func NewBaseLine(params Params) *BaseLine {
 
 ### Set Parameters 
 
-`SetParams` is used to set hypeparameters and restore hypeparameters from the map `Params` to temporary variables of model struct. `Base.SetParams` must be called since there are hidden parameters for the [Base](https://godoc.org/github.com/zhenghaoz/gorse/model#Base) model.
+`SetParams` is used to set hyperparameters and restore hyperparameters from the map `Params` to temporary variables of the model struct. `Base.SetParams` must be called since there are hidden parameters for the [Base](https://godoc.org/github.com/zhenghaoz/gorse/model#Base) model.
 
 ```go
 func (baseLine *BaseLine) SetParams(params Params) {
@@ -52,7 +52,7 @@ func (baseLine *BaseLine) SetParams(params Params) {
 
 ### Fit
 
-`Fit` trains the model using given training dataset. [FitOption](https://godoc.org/github.com/zhenghaoz/gorse/base#FitOption) is used to set options of fitting including verbose and multiple thread fitting.
+`Fit` trains the model using given training dataset. [FitOption](https://godoc.org/github.com/zhenghaoz/gorse/base#FitOption) is used to set options of fitting including verbose and multi-thread fitting.
 
 ```go
 func (baseLine *BaseLine) Fit(trainSet TrainSet, options ...FitOption) {
