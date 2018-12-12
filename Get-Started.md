@@ -28,11 +28,21 @@ func main() {
 
 The simple example has almost included all key components in the `gorse` package. They are
 
-- **Dataset**
+#### Dataset
 
-`core.LoadDataFromBuiltIn("ml-100k")` loads the built-in MovieLens 100K dataset. There are several built-in datasets providede by `gorse` for testing purpose. We can load our own data from a CSV file by `core.LoadDataFromCSV`.
+`data := core.LoadDataFromBuiltIn("ml-100k")` 
 
-- Models
+[LoadDataFromBuiltIn](https://godoc.org/github.com/zhenghaoz/gorse/core#LoadDataFromBuiltIn) loads the built-in MovieLens 100K dataset. There are several built-in datasets providede by `gorse` for testing purpose. We can load our own data from a CSV file by [LoadDataFromCSV](https://godoc.org/github.com/zhenghaoz/gorse/core#LoadDataFromCSV).
+
+`train, test := core.Split(data, 0.2, nil)`
+
+[Split](https://godoc.org/github.com/zhenghaoz/gorse/core#Split) splits the dataset to a training dataset (80%) and a test dataset (20%), and the random seed is not set. More complex split could be achieved by [Splitter](https://godoc.org/github.com/zhenghaoz/gorse/core#Splitter).
+
+#### Models
+
+`svd := model.NewSVD(nil)`
+
+[NewSVD](https://godoc.org/github.com/zhenghaoz/gorse/model#NewSVD) creats a SVD model and default hyper-parameters are used. All models could be found in the [model](https://godoc.org/github.com/zhenghaoz/gorse/model) package.
 
 - Training
 
