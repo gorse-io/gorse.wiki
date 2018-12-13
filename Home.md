@@ -3,9 +3,10 @@ Welcome to the `gorse` wiki!
 ## Tutorial
 
 - User Guide: Get Started ([English](https://github.com/zhenghaoz/gorse/wiki/Get-Started))
-- User Guide: Model Selection ([English](https://github.com/zhenghaoz/gorse/wiki/Model-Selection))
+- User Guide: Model Persistence ([English](https://github.com/zhenghaoz/gorse/wiki/Model-Persistence))
 - User Guide: Save Model ([English](https://github.com/zhenghaoz/gorse/wiki/Save-Model))
 - User Guide: Implement New Model ([English](https://github.com/zhenghaoz/gorse/wiki/Implement-New-Model))
+- User Guide: Rating vs Ranking ([English](https://github.com/zhenghaoz/gorse/wiki/Rating-vs-Ranking))
 
 ## Document
 
@@ -14,4 +15,4 @@ Welcome to the `gorse` wiki!
 
 ## Example
 
-- A Tiny Recommender Server (简体中文)
+- A Tiny Recommender Server ([English](https://github.com/zhenghaoz/gorse/wiki/A-Tiny-Recommender-Server) / 简体中文)
