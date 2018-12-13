@@ -36,16 +36,22 @@ The simple example has almost included all key components in the `gorse` package
 
 `train, test := core.Split(data, 0.2, nil)`
 
-[Split](https://godoc.org/github.com/zhenghaoz/gorse/core#Split) splits the dataset to a training dataset (80%) and a test dataset (20%), and the random seed is not set. More complex split could be achieved by [Splitter](https://godoc.org/github.com/zhenghaoz/gorse/core#Splitter).
+[Split](https://godoc.org/github.com/zhenghaoz/gorse/core#Split) splits the dataset to a training dataset (80%) and a test dataset (20%), and the random seed is not set. A more complex split could be achieved by [Splitter](https://godoc.org/github.com/zhenghaoz/gorse/core#Splitter).
 
 #### Models
 
 `svd := model.NewSVD(nil)`
 
-[NewSVD](https://godoc.org/github.com/zhenghaoz/gorse/model#NewSVD) creats a SVD model and default hyper-parameters are used. All models could be found in the [model](https://godoc.org/github.com/zhenghaoz/gorse/model) package.
+[NewSVD](https://godoc.org/github.com/zhenghaoz/gorse/model#NewSVD) creates an SVD model and default hyper-parameters are used. All models could be found in the [model](https://godoc.org/github.com/zhenghaoz/gorse/model) package.
 
-- Training
+#### Training
 
-- Evaluate
+`svd.Fit(train)`
 
-- Predict
+#### Evaluate
+
+`core.RMSE(svd, test)`
+
+#### Predict
+
+`svd.Predict(4, 8)`
