@@ -8,7 +8,7 @@ Welcome to the `gorse` wiki!
 - User Guide: Implement New Model ([English](https://github.com/zhenghaoz/gorse/wiki/Implement-New-Model))
 - User Guide: Rating vs Ranking ([English](https://github.com/zhenghaoz/gorse/wiki/Rating-vs-Ranking))
 
-## Document
+## Developer's Note
 
 - Algorithms for Recommender System: Rating Prediction ([简体中文](https://sine-x.com/gorse-1/))
 - Algorithms for Recommender System: Item Ranking (简体中文)
