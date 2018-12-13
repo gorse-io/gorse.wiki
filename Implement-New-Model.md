@@ -18,9 +18,9 @@ type BaseLine struct {
 
 There are three sections:
 
-- **Base**: 
-- **Persistent Variables**:
-- **Temporary Variables**:
+- **Base**: [Base](https://godoc.org/github.com/zhenghaoz/gorse/model#Base) provides some infrastructure and should be included by every model. 
+- **Persistent Variables**: Persistent variables will be stored when saving the model. Their names start with an uppercase alphabet. Trainable parameters are always persistent variables.
+- **Temporary Variables**: Temporary variables will be deprecated when saving the model. Their names start with a lowercase alphabet. Extracted hyperparameters are always temporary variables.
 
 ## Methods
 
@@ -52,7 +52,7 @@ func (baseLine *BaseLine) SetParams(params Params) {
 
 ### Fit
 
-`Fit` trains the model using given training dataset. [FitOption](https://godoc.org/github.com/zhenghaoz/gorse/base#FitOption) is used to set options of fitting including verbose and multi-thread fitting.
+`Fit` trains the model using given training dataset. [FitOption](https://godoc.org/github.com/zhenghaoz/gorse/base#FitOption) is used to set options of fitting including verbose and multi-thread fitting. [Init](https://godoc.org/github.com/zhenghaoz/gorse/model#Base.Init) must be called first to extract ID sets, fit options, etc.
 
 ```go
 func (baseLine *BaseLine) Fit(trainSet TrainSet, options ...FitOption) {
