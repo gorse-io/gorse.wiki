@@ -16,11 +16,11 @@ There are typically two kinds of available feedbacks from users: **explicit feed
 
 ### Rating Prediction
 
-
+**Given a user and an item, the recommender is required to predict the rating.** It works with explicit feedbacks but might be intractable in practice since there are few explicit feedbacks in the real world.
 
 ### Item Ranking
 
-
+**In this case, a list of items are recommended to a user.** For explicit feedbacks, items could be ranked by their predicted ratings. For implicit feedbacks, item ranking could be done by ranking models. The ranking model could be point-wise (WRMF), pair-wise (BPR) or list-wise (CLiMF).
 
 ## Algorithms
 
