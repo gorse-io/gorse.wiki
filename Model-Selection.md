@@ -7,7 +7,7 @@ There are typically two evaluation approaches for recommender system: rating and
 
 ## Cross-Validation
 
-
+<img width=420 src="https://img.sine-x.com/cross-validation.png">
 
 ## Parameter Search
 
