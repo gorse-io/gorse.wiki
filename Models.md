@@ -22,7 +22,22 @@ There are typically two kinds of available feedbacks from users: **explicit feed
 
 **In this case, a list of items are recommended to a user.** For explicit feedbacks, items could be ranked by their predicted ratings. For implicit feedbacks, item ranking could be done by ranking models. The ranking model could be point-wise (WRMF), pair-wise (BPR) or list-wise (CLiMF).
 
-## Algorithms
+## Models
+
+There are models implemented in `gorse`:
+
+| Model | Feedback | Task |
+|-|-|-|
+| [BaseLine](https://godoc.org/github.com/zhenghaoz/gorse/model#BaseLine) | explicit | prediction |
+| [NMF](https://godoc.org/github.com/zhenghaoz/gorse/model#NMF) | explicit | prediction |
+| [SVD](https://godoc.org/github.com/zhenghaoz/gorse/model#SVD) | explicit | prediction |
+| [SVD++](https://godoc.org/github.com/zhenghaoz/gorse/model#SVDpp) | explicit | prediction |
+| [KNN](https://godoc.org/github.com/zhenghaoz/gorse/model#KNN) | explicit | prediction |
+| [CoClustering](https://godoc.org/github.com/zhenghaoz/gorse/model#CoClustering) | explicit | prediction |
+| [SlopeOne](https://godoc.org/github.com/zhenghaoz/gorse/model#SlopeOne) | explicit | prediction |
+| [ItemPop](https://godoc.org/github.com/zhenghaoz/gorse/model#ItemPop) | implicit | ranking/pointwise |
+| [WRMF](https://godoc.org/github.com/zhenghaoz/gorse/model#WRMF) | implicit | ranking/pointwise |
+| [BPR](https://godoc.org/github.com/zhenghaoz/gorse/model#SVD) | implicit | ranking/pairwise |
 
 ### Nearest Neighbors
 
