@@ -9,6 +9,12 @@ There are typically two evaluation approaches for recommender system: rating and
 
 <img width=420 src="https://img.sine-x.com/cross-validation.png">
 
+The performance of a model should be evaluated by cross-validation. There are three stages in cross-validation:
+
+- **Split**: Dataset is divided by the [spliter](https://godoc.org/github.com/zhenghaoz/gorse/core#Splitter) to two parts: training dataset and test dataset. There are three splitters in `gorse`: k-fold splitter, ratio splitter and user-leave-one-out splitter.
+- **Fit**: Fit a recommendation [model](https://godoc.org/github.com/zhenghaoz/gorse/model) with the training dataset.
+- **Evaluation**: The performance of the fitted model is evaluated by the [evaluator](https://godoc.org/github.com/zhenghaoz/gorse/core#CVEvaluator).
+
 ## Parameter Search
 
 `gorse` provides tools for searching best hyperparameters of models. Given a grid of candidate hyperparameters, there are two strategies:
