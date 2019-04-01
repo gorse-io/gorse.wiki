@@ -26,21 +26,15 @@ There are typically two kinds of available feedbacks from users: **explicit feed
 
 There are models implemented in `gorse`:
 
-| Model | Feedback | Task |
-|-|-|-|
-| [BaseLine](https://godoc.org/github.com/zhenghaoz/gorse/model#BaseLine) | explicit | prediction |
-| [NMF](https://godoc.org/github.com/zhenghaoz/gorse/model#NMF) | explicit | prediction |
-| [SVD](https://godoc.org/github.com/zhenghaoz/gorse/model#SVD) | explicit | prediction |
-| [SVD++](https://godoc.org/github.com/zhenghaoz/gorse/model#SVDpp) | explicit | prediction |
-| [KNN](https://godoc.org/github.com/zhenghaoz/gorse/model#KNN) | explicit | prediction |
-| [CoClustering](https://godoc.org/github.com/zhenghaoz/gorse/model#CoClustering) | explicit | prediction |
-| [SlopeOne](https://godoc.org/github.com/zhenghaoz/gorse/model#SlopeOne) | explicit | prediction |
+| Model | Feedback | Task | [Reference](https://github.com/zhenghaoz/gorse#references) |
+|-|-|-|-|
+| [BaseLine](https://godoc.org/github.com/zhenghaoz/gorse/model#BaseLine) | explicit | prediction | [10] |
+| [NMF](https://godoc.org/github.com/zhenghaoz/gorse/model#NMF) | explicit | prediction | [3] |
+| [SVD](https://godoc.org/github.com/zhenghaoz/gorse/model#SVD) | explicit | prediction | [10] |
+| [SVD++](https://godoc.org/github.com/zhenghaoz/gorse/model#SVDpp) | explicit | prediction | [10] |
+| [KNN](https://godoc.org/github.com/zhenghaoz/gorse/model#KNN) | explicit | prediction | [9] |
+| [CoClustering](https://godoc.org/github.com/zhenghaoz/gorse/model#CoClustering) | explicit | prediction | [5] |
+| [SlopeOne](https://godoc.org/github.com/zhenghaoz/gorse/model#SlopeOne) | explicit | prediction | [4] |
 | [ItemPop](https://godoc.org/github.com/zhenghaoz/gorse/model#ItemPop) | implicit | ranking/pointwise |
-| [WRMF](https://godoc.org/github.com/zhenghaoz/gorse/model#WRMF) | implicit | ranking/pointwise |
+| [WRMF](https://godoc.org/github.com/zhenghaoz/gorse/model#WRMF) | implicit | ranking/pointwise | [7] |
 | [BPR](https://godoc.org/github.com/zhenghaoz/gorse/model#SVD) | implicit | ranking/pairwise |
-
-### Nearest Neighbors
-
-### Matrix Factorization
-
-### Others
