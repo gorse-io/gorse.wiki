@@ -38,3 +38,5 @@ There are models implemented in `gorse`:
 | [ItemPop](https://godoc.org/github.com/zhenghaoz/gorse/model#ItemPop) | implicit | ranking/pointwise |
 | [WRMF](https://godoc.org/github.com/zhenghaoz/gorse/model#WRMF) | implicit | ranking/pointwise | [7] |
 | [BPR](https://godoc.org/github.com/zhenghaoz/gorse/model#SVD) | implicit | ranking/pairwise |
+
+Apparently, these models using implicit feedbacks are more general since explicit feedbacks could be converted to implicit feedbacks and item ranking could be done by rating prediction.
