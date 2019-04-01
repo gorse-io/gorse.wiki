@@ -15,6 +15,22 @@ The performance of a model should be evaluated by cross-validation. There are th
 - **Fit**: Fit a recommendation [model](https://godoc.org/github.com/zhenghaoz/gorse/model) with the training dataset.
 - **Evaluation**: The performance of the fitted model is evaluated by the [evaluator](https://godoc.org/github.com/zhenghaoz/gorse/core#CVEvaluator).
 
+```go
+data := core.LoadDataFromBuiltIn("ml-100k")
+algo := model.NewSVDpp(base.Params{
+	base.NEpochs:    100,
+	base.Reg:        0.07,
+	base.Lr:         0.005,
+	base.NFactors:   50,
+	base.InitMean:   0,
+	base.InitStdDev: 0.001,
+})
+out := core.CrossValidate(algo, data, core.NewKFoldSplitter(5), 0,
+	core.NewRatingEvaluator(core.RMSE, core.MAE))
+fmt.Printf("RMSE = %.5f\n", stat.Mean(out[0].TestScore, nil))
+fmt.Printf("MAE = %.5f\n", stat.Mean(out[1].TestScore, nil))
+```
+
 ## Parameter Search
 
 `gorse` provides tools for searching best hyperparameters of models. Given a grid of candidate hyperparameters, there are two strategies:
