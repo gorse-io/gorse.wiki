@@ -3,9 +3,8 @@
 - [Models](https://github.com/zhenghaoz/gorse/wiki/Models)
 - [References](https://github.com/zhenghaoz/gorse/wiki/References)
 ## Benchmarks
-- [Rating Prediction](#)
-- [Item Ranking](#)
-- [Recommendation Server](#)
+- [Model Benchmarks](https://github.com/zhenghaoz/gorse/wiki/Model-Benchmarks)
+- [Server Benchmarks](#)
 ## Server
 - [Installation](#)
 - [CLI Tools](#)
