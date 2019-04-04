@@ -1,6 +1,7 @@
 ## Introduction
 - [Home](https://github.com/zhenghaoz/gorse/wiki)
 - [Models](https://github.com/zhenghaoz/gorse/wiki/Models)
+- [References](https://github.com/zhenghaoz/gorse/wiki/References)
 ## Benchmarks
 - [Rating Prediction](#)
 - [Item Ranking](#)
