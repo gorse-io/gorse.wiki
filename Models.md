@@ -35,8 +35,8 @@ There are models implemented in `gorse`:
 | [KNN](https://godoc.org/github.com/zhenghaoz/gorse/model#KNN) | explicit | prediction | [9] |
 | [CoClustering](https://godoc.org/github.com/zhenghaoz/gorse/model#CoClustering) | explicit | prediction | [5] |
 | [SlopeOne](https://godoc.org/github.com/zhenghaoz/gorse/model#SlopeOne) | explicit | prediction | [4] |
-| [ItemPop](https://godoc.org/github.com/zhenghaoz/gorse/model#ItemPop) | implicit | ranking/pointwise |
+| [ItemPop](https://godoc.org/github.com/zhenghaoz/gorse/model#ItemPop) | implicit | ranking/pointwise | [11] |
 | [WRMF](https://godoc.org/github.com/zhenghaoz/gorse/model#WRMF) | implicit | ranking/pointwise | [7] |
-| [BPR](https://godoc.org/github.com/zhenghaoz/gorse/model#SVD) | implicit | ranking/pairwise |
+| [BPR](https://godoc.org/github.com/zhenghaoz/gorse/model#SVD) | implicit | ranking/pairwise | [11] |
 
 Apparently, these models using implicit feedbacks are more general since explicit feedbacks could be converted to implicit feedbacks and item ranking could be done by rating prediction.
