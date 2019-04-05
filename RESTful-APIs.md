@@ -62,7 +62,7 @@ curl -X PUT -H 'Content-Type: application/json' 127.0.0.1:8080/items -d '[2048,2
 
 ```bash
 curl -X PUT -H 'Content-Type: application/json' 127.0.0.1:8080/ratings \
-    -d '[{"UserId":2048,"ItemId":1000,"Rating":3},{"UserId":2048,"ItemId":1000,"Rating":3},{"UserId":2048,"ItemId":1000,"Rating":3}]'
+    -d '[{"UserId":2048,"ItemId":1000,"Rating":3},{"UserId":2049,"ItemId":1000,"Rating":3},{"UserId":2050,"ItemId":1000,"Rating":3}]'
 
 {
  "Failed": false,
