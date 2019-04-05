@@ -52,7 +52,7 @@ func (baseLine *BaseLine) SetParams(params Params) {
 
 ### Fit
 
-`Fit` trains the model using given training dataset. [FitOption](https://godoc.org/github.com/zhenghaoz/gorse/base#FitOption) is used to set options of fitting including verbose and multi-thread fitting. [Init](https://godoc.org/github.com/zhenghaoz/gorse/model#Base.Init) must be called first to extract ID sets, fit options, etc.
+`Fit` trains the model using a given training dataset. [FitOption](https://godoc.org/github.com/zhenghaoz/gorse/base#FitOption) is used to set options of fitting including verbose and multi-thread fitting. [Init](https://godoc.org/github.com/zhenghaoz/gorse/model#Base.Init) must be called first to extract ID sets, fit options, etc.
 
 ```go
 func (baseLine *BaseLine) Fit(trainSet TrainSet, options ...FitOption) {
