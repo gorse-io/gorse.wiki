@@ -6,10 +6,8 @@
 - [Model Benchmarks](https://github.com/zhenghaoz/gorse/wiki/Model-Benchmarks)
 - [Server Benchmarks](#)
 ## Server
-- [Installation](#)
 - [CLI Tools](#)
 - [Restful API](#)
-- [A System Example](#)
 ## Package
 - [A Simple Example](https://github.com/zhenghaoz/gorse/wiki/A-Simple-Example)
 - [Model Selection](https://github.com/zhenghaoz/gorse/wiki/Model-Selection)
