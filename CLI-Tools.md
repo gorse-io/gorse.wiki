@@ -3,7 +3,7 @@
 ```bash
 gorse init [data source] [flags]
 ```
-| | | |
+| | Flag | Description |
 | -|- |- |
  |    | --driver string |  database driver (default "mysql")|
  | -h| --help          |  help for init|
@@ -14,7 +14,7 @@ gorse init [data source] [flags]
 ```bash
 gorse cv [model] [flags]
 ```
-||||
+||Flag|Description|
 |-|-|-|
  |    | --csv-header             | load CSV file with header|
  |    | --csv-sep string         | load CSV file with separator (default "\t")|
@@ -58,7 +58,7 @@ gorse cv [model] [flags]
 gorse data [cmd_data source] [flags]
 ```
 
-| | | |
+| | Flag | Description |
 |-|-|-|
  |    | --driver string             |  database driver (default "mysql")|
 |  -h| --help                      |  help for data|
