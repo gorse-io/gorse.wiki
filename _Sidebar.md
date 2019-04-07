@@ -6,6 +6,7 @@
 - [Model Benchmarks](https://github.com/zhenghaoz/gorse/wiki/Model-Benchmarks)
 - [Server Benchmarks](https://github.com/zhenghaoz/gorse/wiki/Server-Benchmark)
 ## Server
+- [Setup a Server](https://github.com/zhenghaoz/gorse/wiki/Setup-a-Server)
 - [CLI Tools](https://github.com/zhenghaoz/gorse/wiki/CLI-Tools)
 - [RESTful APIs](https://github.com/zhenghaoz/gorse/wiki/RESTful-APIs)
 ## Package
