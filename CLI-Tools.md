@@ -1,18 +1,7 @@
-## Initialization Tool
-
-```bash
-gorse init [data source] [flags]
-```
-| | Flag | Description |
-| -|- |- |
- |    | --driver string |  database driver (default "mysql")|
- | -h| --help          |  help for init|
-
-
 ## Cross Validation Tool
 
 ```bash
-gorse cv [model] [flags]
+gorse test [model] [flags]
 ```
 ||Flag|Description|
 |-|-|-|
@@ -52,7 +41,7 @@ gorse cv [model] [flags]
   |   | --top int               |  evaluate the model in top N ranking (default 10)|
 
 
-## Data Import Tool
+## Data Import/Export Tool
 
 ```bash
 gorse data [cmd_data source] [flags]
