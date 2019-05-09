@@ -44,7 +44,10 @@ gorse test [model] [flags]
 ## Data Import/Export Tool
 
 ```bash
-gorse data [cmd_data source] [flags]
+gorse export-feedback [database_file] [csv_file] [flags]
+gorse import-feedback [database_file] [csv_file] [flags]
+gorse export-items [database_file] [csv_file] [flags]
+gorse import-items [database_file] [csv_file] [flags]
 ```
 
 | | Flag | Description |
