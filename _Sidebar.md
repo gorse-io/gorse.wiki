@@ -2,9 +2,6 @@
 - [Home](https://github.com/zhenghaoz/gorse/wiki)
 - [Models](https://github.com/zhenghaoz/gorse/wiki/Models)
 - [References](https://github.com/zhenghaoz/gorse/wiki/References)
-## Benchmarks
-- [Model Benchmarks](https://github.com/zhenghaoz/gorse/wiki/Model-Benchmarks)
-- [Performance Benchmarks](https://github.com/zhenghaoz/gorse/wiki/Performance-Benchmark)
 ## Server
 - [Setup a Server](https://github.com/zhenghaoz/gorse/wiki/Setup-a-Server)
 - [CLI Tools](https://github.com/zhenghaoz/gorse/wiki/CLI-Tools)
