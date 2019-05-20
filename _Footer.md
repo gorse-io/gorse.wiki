@@ -1,1 +1,0 @@
-[GoDoc](https://godoc.org/github.com/zhenghaoz/gorse) - [Wiki](https://github.com/zhenghaoz/gorse/wiki) - [Source](https://github.com/zhenghaoz/gorse) - [Feedback](https://github.com/zhenghaoz/gorse/issues)
